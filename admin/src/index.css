@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  body {
+    @apply bg-naija-black text-white antialiased;
+    overflow-x: hidden;
+  }
+  ::selection {
+    @apply bg-naija-green/30 text-white;
+  }
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-naija-black;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-naija-green/40 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-naija-green/60;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-2.5 bg-naija-green text-white font-semibold rounded-pill hover:bg-naija-green-light transition-all duration-300 hover:shadow-[0_0_30px_rgba(0,135,81,0.4)] active:scale-95;
+  }
+  .btn-outline {
+    @apply px-6 py-2.5 border border-white/20 text-white font-semibold rounded-pill hover:border-naija-green hover:bg-naija-green/10 transition-all duration-300;
+  }
+  .card-dark {
+    @apply bg-naija-black-card border border-naija-border rounded-card;
+  }
+}

@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-naija-black text-white antialiased;
+    overflow-x: hidden;
+  }
+  ::selection {
+    @apply bg-naija-green/30 text-white;
+  }
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-naija-black;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-naija-green/40 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-naija-green/60;
+  }
+}
+
+@layer components {
+  .text-gradient {
+    @apply bg-gradient-to-r from-naija-green-light via-naija-green to-naija-green-dark bg-clip-text text-transparent;
+  }
+  .btn-primary {
+    @apply px-8 py-3.5 bg-naija-green text-white font-semibold rounded-pill hover:bg-naija-green-light transition-all duration-300 hover:shadow-[0_0_30px_rgba(0,135,81,0.4)] active:scale-95;
+  }
+  .btn-outline {
+    @apply px-8 py-3.5 border border-white/20 text-white font-semibold rounded-pill hover:border-naija-green hover:bg-naija-green/10 transition-all duration-300 active:scale-95;
+  }
+  .card-glass {
+    @apply bg-naija-black-card/80 backdrop-blur-xl border border-naija-border rounded-card;
+  }
+  .card-elevated {
+    @apply bg-naija-black-elevated border border-naija-border rounded-card hover:border-naija-green/30 transition-all duration-500;
+  }
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8 xl:px-16 2xl:px-24;
+  }
+  .heading-display {
+    @apply text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black tracking-tight uppercase leading-[0.95];
+  }
+  .heading-section {
+    @apply text-3xl sm:text-4xl md:text-5xl font-black tracking-tight uppercase;
+  }
+  .text-body {
+    @apply text-naija-white-muted leading-relaxed;
+  }
+  .nav-link {
+    @apply text-sm text-naija-white-muted hover:text-white transition-colors duration-300;
+  }
+  .glow-green {
+    box-shadow: 0 0 60px rgba(0, 135, 81, 0.15);
+  }
+  .glow-green-strong {
+    box-shadow: 0 0 80px rgba(0, 135, 81, 0.3), 0 0 120px rgba(0, 135, 81, 0.1);
+  }
+}
