@@ -30,9 +30,9 @@ export default function Register() {
   }
 
   const programs = [
-    { value: 'junior', label: 'Junior Stars (5-8 years)', price: '₦30,000/term' },
-    { value: 'youth', label: 'Youth Elite (9-12 years)', price: '₦45,000/term' },
-    { value: 'senior', label: 'Senior Pros (13-15 years)', price: '₦60,000/term' },
+    { value: 'junior', label: 'Junior Stars (5-8 years)', price: '$300/term' },
+    { value: 'youth', label: 'Youth Elite (9-12 years)', price: '$450/term' },
+    { value: 'senior', label: 'Senior Pros (13-15 years)', price: '$600/term' },
   ]
 
   const inputClass = "w-full px-4 py-3 bg-naija-black-light border border-naija-border rounded-xl text-white text-sm focus:ring-2 focus:ring-naija-green/50 focus:border-naija-green outline-none transition-all placeholder:text-naija-white-dim"
